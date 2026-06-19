@@ -1,0 +1,63 @@
+{
+    "usuarios": [
+        {
+            "id": 1,
+            "rol": "admin",
+            "usuario": "admin",
+            "password": "admin",
+            "nombre": "Administrador del Sistema"
+        },
+        {
+            "id": 2,
+            "rol": "estudiante",
+            "usuario": "maria",
+            "password": "123",
+            "codigo": "2024001",
+            "nombre": "María López",
+            "carrera": "Informática",
+            "notas": [
+                {
+                    "sigla": "INF-111",
+                    "materia": "Introducción a la Programación",
+                    "nota": 78
+                },
+                {
+                    "sigla": "INF-112",
+                    "materia": "Estructuras Discretas",
+                    "nota": 65
+                },
+                {
+                    "sigla": "INF-113",
+                    "materia": "Programación I",
+                    "nota": 82
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "rol": "estudiante",
+            "usuario": "lucas",
+            "password": "123",
+            "codigo": "2024002",
+            "nombre": "Lucas Pérez",
+            "carrera": "Informática",
+            "notas": [
+                {
+                    "sigla": "INF-111",
+                    "materia": "Introducción a la Programación",
+                    "nota": 71
+                },
+                {
+                    "sigla": "INF-112",
+                    "materia": "Estructuras Discretas",
+                    "nota": 69
+                },
+                {
+                    "sigla": "INF-113",
+                    "materia": "Programación I",
+                    "nota": 75
+                }
+            ]
+        }
+    ]
+}   

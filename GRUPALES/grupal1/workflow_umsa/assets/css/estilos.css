@@ -1,0 +1,669 @@
+:root {
+    --bg: #f3f4f6;
+    --text: #111827;
+    --panel: #ffffff;
+    --topbar: #111827;
+    --topbar-text: #ffffff;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --input-bg: #ffffff;
+    --input-border: #cbd5e1;
+
+    --primary: #2563eb;
+    --success: #16a34a;
+    --warning: #f59e0b;
+    --danger: #dc2626;
+    --light-btn: #f9fafb;
+    --light-btn-text: #111827;
+}
+
+[data-theme="dark"] {
+    --bg: #0f172a;
+    --text: #e5e7eb;
+    --panel: #1e293b;
+    --topbar: #020617;
+    --topbar-text: #f8fafc;
+    --muted: #94a3b8;
+    --border: #334155;
+    --input-bg: #0f172a;
+    --input-border: #475569;
+
+    --primary: #3b82f6;
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --light-btn: #334155;
+    --light-btn-text: #e5e7eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f4f6;
+    color: #111827;
+}
+
+/* LOGIN */
+
+.login-body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #111827;
+    padding: 1rem;
+}
+
+.login-card {
+    width: min(430px, 100%);
+    background: white;
+    padding: 2rem;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .25);
+}
+
+.logo-login {
+    width: 90px;
+    height: auto;
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+.login-card h1 {
+    margin: 0;
+    text-align: center;
+}
+
+.login-card p {
+    text-align: center;
+    color: #4b5563;
+}
+
+/* GENERAL */
+
+.topbar {
+    background: #111827;
+    color: white;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.topbar p {
+    margin: .25rem 0 0;
+    color: #d1d5db;
+}
+
+.container {
+    width: min(1200px, calc(100% - 2rem));
+    margin: 1.5rem auto;
+}
+
+.panel,
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .08);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.big {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* FORMULARIOS */
+
+label {
+    display: grid;
+    gap: .35rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: .75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font: inherit;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    transform: scale(1.2);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    align-items: end;
+}
+
+/* BOTONES */
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    align-items: center;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: 0;
+    padding: .75rem 1rem;
+    border-radius: 10px;
+    background: #e5e7eb;
+    color: #111827;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    min-height: 42px;
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-warning {
+    background: #f59e0b;
+    color: #111827;
+}
+
+.btn-light {
+    background: #f9fafb;
+    color: #111827;
+}
+
+.btn-danger {
+    background: #dc2626;
+    color: white;
+}
+
+.btn-success {
+    background: #16a34a;
+    color: white;
+}
+
+/* ALERTAS */
+
+.alert {
+    padding: .85rem 1rem;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.alert-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.alert-danger {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.alert-warning {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+/* WORKFLOW */
+
+.workflow-line {
+    display: flex;
+    gap: .75rem;
+    overflow-x: auto;
+    padding-bottom: .5rem;
+    margin-bottom: 1rem;
+}
+
+.workflow-line .step,
+.workflow-mini span {
+    padding: .75rem 1rem;
+    border-radius: 999px;
+    background: #e5e7eb;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.workflow-line .step.active,
+.workflow-mini .active {
+    background: #2563eb;
+    color: white;
+}
+
+.workflow-line .step.done {
+    background: #16a34a;
+    color: white;
+}
+
+.workflow-mini {
+    display: flex;
+    gap: .4rem;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+}
+
+.workflow-mini span {
+    font-size: .8rem;
+}
+
+/* TABLAS */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 760px;
+}
+
+th,
+td {
+    padding: .75rem;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #f9fafb;
+}
+
+.muted {
+    color: #6b7280;
+    font-size: .95rem;
+}
+
+.badge-danger-text {
+    color: #991b1b;
+    font-weight: bold;
+}
+
+.info-login {
+    margin-top: 1rem;
+    background: #f3f4f6;
+    padding: .75rem;
+    border-radius: 10px;
+    font-size: .9rem;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 900px) {
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .topbar .actions {
+        width: 100%;
+    }
+
+    .topbar .btn {
+        flex: 1;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* RESPONSIVE CELULAR */
+
+@media (max-width: 600px) {
+    html {
+        font-size: 15px;
+    }
+
+    .container {
+        width: calc(100% - 1rem);
+        margin: 1rem auto;
+    }
+
+    .topbar {
+        padding: 1rem;
+    }
+
+    .topbar h1 {
+        font-size: 1.2rem;
+    }
+
+    .panel,
+    .card {
+        padding: 1rem;
+        border-radius: 12px;
+    }
+
+    .login-card {
+        padding: 1.25rem;
+        border-radius: 14px;
+    }
+
+    .logo-login {
+        width: 70px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .workflow-line {
+        gap: .5rem;
+    }
+
+    .workflow-line .step {
+        padding: .65rem .85rem;
+        font-size: .9rem;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: .9rem;
+    }
+}
+
+.theme-toggle {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--light-btn);
+    color: var(--light-btn-text);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, .15);
+    transition: transform .2s ease, background .2s ease;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.06);
+}
+
+.theme-toggle:active {
+    transform: scale(.96);
+}
+
+/* ========================= */
+/* MODO OSCURO */
+/* ========================= */
+
+html[data-theme="dark"] body {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+html[data-theme="dark"] .topbar {
+    background: #020617;
+    color: #f8fafc;
+}
+
+html[data-theme="dark"] .topbar p {
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .login-card {
+    background: #1e293b;
+    color: #e5e7eb;
+    border: 1px solid #334155;
+}
+
+html[data-theme="dark"] .container {
+    background: transparent;
+}
+
+html[data-theme="dark"] .muted,
+html[data-theme="dark"] .login-card p {
+    color: #94a3b8;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+    background: #0f172a;
+    color: #e5e7eb;
+    border-color: #475569;
+}
+
+html[data-theme="dark"] table {
+    background: #1e293b;
+    color: #e5e7eb;
+}
+
+html[data-theme="dark"] th {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+html[data-theme="dark"] td,
+html[data-theme="dark"] th {
+    border-bottom: 1px solid #334155;
+}
+
+html[data-theme="dark"] .btn-light {
+    background: #334155;
+    color: #e5e7eb;
+}
+
+html[data-theme="dark"] .theme-toggle {
+    background: #334155;
+    color: #f8fafc;
+}
+
+html[data-theme="dark"] .workflow-line .step {
+    background: #334155;
+    color: #e5e7eb;
+}
+
+html[data-theme="dark"] .workflow-line .step.done {
+    background: #15803d;
+    color: white;
+}
+
+html[data-theme="dark"] .workflow-line .step.active {
+    background: #2563eb;
+    color: white;
+}
+
+html[data-theme="dark"] .alert-success {
+    background: #14532d;
+    color: #bbf7d0;
+}
+
+html[data-theme="dark"] .alert-warning {
+    background: #78350f;
+    color: #fde68a;
+}
+
+html[data-theme="dark"] .alert-danger {
+    background: #7f1d1d;
+    color: #fecaca;
+}
+
+.theme-toggle {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: #f9fafb;
+    color: #111827;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, .15);
+    transition: transform .2s ease, background .2s ease;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.06);
+}
+
+.theme-toggle:active {
+    transform: scale(.96);
+}
+
+ /* Para el botón de cambio de tema en la página de login, lo posicionamos fijo en la esquina inferior derecha para que sea accesible incluso antes de iniciar sesión. */
+.theme-toggle-login {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 1000;
+}
+
+/* ========================= */
+/* CORRECCIÓN BOTONES MODO OSCURO */
+/* ========================= */
+
+/* Botones normales en modo oscuro */
+html[data-theme="dark"] .btn-light {
+    background: #334155;
+    color: #f8fafc;
+    border: 1px solid #475569;
+}
+
+html[data-theme="dark"] .btn-light:hover {
+    background: #475569;
+}
+
+/* Botón de cambiar tema */
+html[data-theme="dark"] .theme-toggle {
+    background: #334155;
+    color: #f8fafc;
+    border: 1px solid #475569;
+}
+
+/* Workflow mini del login */
+.workflow-mini span,
+.workflow-mini a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: .75rem 1rem;
+    border-radius: 999px;
+    background: #e5e7eb;
+    color: #111827;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.workflow-mini .active,
+.workflow-mini span.active,
+.workflow-mini a.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* Workflow mini en modo oscuro */
+html[data-theme="dark"] .workflow-mini span,
+html[data-theme="dark"] .workflow-mini a {
+    background: #334155;
+    color: #f8fafc;
+    border: 1px solid #475569;
+    text-decoration: none;
+}
+
+html[data-theme="dark"] .workflow-mini .active,
+html[data-theme="dark"] .workflow-mini span.active,
+html[data-theme="dark"] .workflow-mini a.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+/* Workflow principal en otras vistas */
+html[data-theme="dark"] .workflow-line .step {
+    background: #334155;
+    color: #f8fafc;
+    border: 1px solid #475569;
+}
+
+html[data-theme="dark"] .workflow-line .step.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+html[data-theme="dark"] .workflow-line .step.done {
+    background: #16a34a;
+    color: white;
+    border-color: #16a34a;
+}
+
+/* Botones azules en modo oscuro */
+html[data-theme="dark"] .btn-primary {
+    background: #2563eb;
+    color: white;
+}
+
+html[data-theme="dark"] .btn-primary:hover {
+    background: #1d4ed8;
+}
+
+/* Cards y paneles con mejor contraste */
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .login-card {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+}
+
+/* Textos secundarios */
+html[data-theme="dark"] .muted,
+html[data-theme="dark"] .login-card p {
+    color: #cbd5e1;
+}

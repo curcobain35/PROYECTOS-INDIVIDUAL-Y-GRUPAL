@@ -1,0 +1,118 @@
+{
+    "materias": [
+        {
+            "id": 1,
+            "sigla": "INF-111",
+            "nombre": "Introducción a la Programación",
+            "paralelos": [
+                {
+                    "nombre": "A",
+                    "docente": "Lic. Ramírez",
+                    "horario": "Lunes y Miércoles 08:00 - 10:00",
+                    "cupo": 30
+                },
+                {
+                    "nombre": "B",
+                    "docente": "Lic. Fernández",
+                    "horario": "Martes y Jueves 10:00 - 12:00",
+                    "cupo": 30
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "sigla": "INF-112",
+            "nombre": "Estructuras Discretas",
+            "paralelos": [
+                {
+                    "nombre": "A",
+                    "docente": "Lic. Mamani",
+                    "horario": "Lunes y Miércoles 10:00 - 12:00",
+                    "cupo": 30
+                },
+                {
+                    "nombre": "B",
+                    "docente": "Lic. Quispe",
+                    "horario": "Viernes 08:00 - 12:00",
+                    "cupo": 30
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "sigla": "INF-113",
+            "nombre": "Programación I",
+            "paralelos": [
+                {
+                    "nombre": "A",
+                    "docente": "Lic. Condori",
+                    "horario": "Lunes y Miércoles 14:00 - 16:00",
+                    "cupo": 30
+                },
+                {
+                    "nombre": "B",
+                    "docente": "Lic. Flores",
+                    "horario": "Martes y Jueves 16:00 - 18:00",
+                    "cupo": 30
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "sigla": "MAT-114",
+            "nombre": "Álgebra",
+            "paralelos": [
+                {
+                    "nombre": "A",
+                    "docente": "Lic. Vargas",
+                    "horario": "Lunes y Miércoles 16:00 - 18:00",
+                    "cupo": 30
+                },
+                {
+                    "nombre": "B",
+                    "docente": "Lic. Rojas",
+                    "horario": "Martes y Jueves 08:00 - 10:00",
+                    "cupo": 30
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "sigla": "MAT-115",
+            "nombre": "Cálculo I",
+            "paralelos": [
+                {
+                    "nombre": "A",
+                    "docente": "Lic. Gutiérrez",
+                    "horario": "Lunes y Miércoles 18:00 - 20:00",
+                    "cupo": 30
+                },
+                {
+                    "nombre": "B",
+                    "docente": "Lic. Salazar",
+                    "horario": "Martes y Jueves 18:00 - 20:00",
+                    "cupo": 30
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "sigla": "FIS-116",
+            "nombre": "Física General",
+            "paralelos": [
+                {
+                    "nombre": "A",
+                    "docente": "Lic. Paredes",
+                    "horario": "Viernes 14:00 - 18:00",
+                    "cupo": 30
+                },
+                {
+                    "nombre": "B",
+                    "docente": "Lic. Medina",
+                    "horario": "Sábado 08:00 - 12:00",
+                    "cupo": 30
+                }
+            ]
+        }
+    ]
+}

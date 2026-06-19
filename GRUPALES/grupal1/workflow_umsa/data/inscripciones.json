@@ -1,0 +1,68 @@
+{
+    "inscripciones": [
+        {
+            "id": 1,
+            "estudiante_id": 2,
+            "fecha": "2026-06-07 16:31:45",
+            "estado": "inscripcion_registrada",
+            "materias": [
+                {
+                    "materia_id": 1,
+                    "sigla": "INF-111",
+                    "nombre": "Introducción a la Programación",
+                    "paralelo": "A"
+                },
+                {
+                    "materia_id": 2,
+                    "sigla": "INF-112",
+                    "nombre": "Estructuras Discretas",
+                    "paralelo": "A"
+                },
+                {
+                    "materia_id": 3,
+                    "sigla": "INF-113",
+                    "nombre": "Programación I",
+                    "paralelo": "A"
+                },
+                {
+                    "materia_id": 4,
+                    "sigla": "MAT-114",
+                    "nombre": "Álgebra",
+                    "paralelo": "A"
+                },
+                {
+                    "materia_id": 5,
+                    "sigla": "MAT-115",
+                    "nombre": "Cálculo I",
+                    "paralelo": "A"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "estudiante_id": 3,
+            "fecha": "2026-06-07 16:34:59",
+            "estado": "inscripcion_registrada",
+            "materias": [
+                {
+                    "materia_id": 3,
+                    "sigla": "INF-113",
+                    "nombre": "Programación I",
+                    "paralelo": "B"
+                },
+                {
+                    "materia_id": 4,
+                    "sigla": "MAT-114",
+                    "nombre": "Álgebra",
+                    "paralelo": "B"
+                },
+                {
+                    "materia_id": 5,
+                    "sigla": "MAT-115",
+                    "nombre": "Cálculo I",
+                    "paralelo": "B"
+                }
+            ]
+        }
+    ]
+}

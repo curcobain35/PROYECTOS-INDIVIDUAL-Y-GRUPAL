@@ -1,0 +1,16 @@
+{
+    "horarios": [
+        {
+            "estudiante_id": 2,
+            "tipo": "regular",
+            "inicio": "2026-06-07 18:02:52",
+            "fin": "2026-06-07 18:04:52"
+        },
+        {
+            "estudiante_id": 3,
+            "tipo": "regular",
+            "inicio": "2026-06-07 18:04:52",
+            "fin": "2026-06-07 18:06:52"
+        }
+    ]
+}
